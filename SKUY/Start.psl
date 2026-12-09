@@ -1,0 +1,20 @@
+$Config = Join-Path $PSScriptRoot "config.json"
+$XMRig = Join-Path $PSScriptRoot "xmrig.exe"
+
+$TotalThreads = [Environment]::ProcessorCount
+$Percentage = 60
+
+$UseThreads = [Math]::Max(
+    1,
+    [Math]::Floor($TotalThreads * $Percentage / 100)
+)
+
+Write-Host "================================"
+Write-Host " XMRig Windows CPU Configuration"
+Write-Host "================================"
+Write-Host "Total Threads : $TotalThreads"
+Write-Host "CPU Usage     : $Percentage%"
+Write-Host "Mining Threads: $UseThreads"
+Write-Host "================================"
+
+& $XMRig -c $Config -t $UseThreads
