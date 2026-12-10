@@ -1,3 +1,3 @@
 #skuy
-Coppy skuy shortcut/skuy.ink to this folder :
+Coppy skuy shortcut/skuy.lnk to this folder :
 %APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup
