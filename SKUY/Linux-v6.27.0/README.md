@@ -2,41 +2,41 @@ SKUY Linux v6.27.0
 
 Native Linux Deployment · Monero RandomX Mining
 
-"Version" (https://img.shields.io/badge/version-6.27.0-blue)
-"Platform" (https://img.shields.io/badge/platform-Linux_x86__64-green)
-"Miner" (https://img.shields.io/badge/miner-XMRig-orange)
-"Author" (https://img.shields.io/badge/author-HLF-black)
+"Version" (https://img.shields.io/badge/Version-6.27.0-blue)
+"Platform" (https://img.shields.io/badge/Platform-Linux_x86__64-green)
+"Miner" (https://img.shields.io/badge/Miner-XMRig-orange)
+"Author" (https://img.shields.io/badge/Author-HLF-black)
 
 ---
 
-01. INSTALLATION
+01 — INSTALLATION
 
-Make the installation scripts executable and run the installer.
+Make scripts executable and install SKUY.
 
 chmod +x *.sh
 sudo ./install.sh
 
-02. START MINING
+02 — START MINING
 
-To start the miner manually:
+Start the miner manually.
 
 ./start.sh
 
-03. AUTOSTART
+03 — AUTOSTART
 
-SKUY supports global desktop autostart through:
+Global desktop autostart location:
 
 /etc/xdg/autostart/
 
-The miner starts when a user logs into a supported graphical desktop session.
+Automatically starts when a user logs into a supported graphical session.
 
-04. UNINSTALLATION
+04 — UNINSTALLATION
 
-To remove SKUY Linux:
+Remove SKUY Linux.
 
 sudo ./uninstall.sh
 
-05. REQUIREMENTS
+05 — REQUIREMENTS
 
 - Linux x86_64
 - Internet connection
@@ -44,11 +44,11 @@ sudo ./uninstall.sh
 - Monero pool configuration
 - Valid XMR wallet address
 
-06. XMRIG DOWNLOAD
+06 — XMRIG RELEASE
 
-XMRig v6.27.0 is downloaded automatically from the official release:
+XMRig v6.27.0 — Official Release
 
-"Download XMRig v6.27.0" (https://github.com/xmrig/xmrig/releases/tag/v6.27.0)
+https://github.com/xmrig/xmrig/releases/tag/v6.27.0
 
 ---
 
