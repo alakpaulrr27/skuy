@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=SKUY Monero Miner
+Comment=Start the SKUY XMRig miner at desktop login
+Exec=/opt/skuy/start.sh
+Terminal=true
+X-GNOME-Autostart-enabled=true
